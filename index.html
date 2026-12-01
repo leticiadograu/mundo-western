@@ -3,365 +3,194 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mundo Western | Moda Country</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mundo Western | Boutique Country</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Georgia, serif;
-  background: #f8f3e9;
-  color: #493629;
-}
-
-header {
-  background: #493629;
-  color: #f8f0df;
-  padding: 22px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  font-size: 27px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.logo span {
-  color: #d4ad78;
-}
-
-nav a {
-  color: #fff4df;
-  text-decoration: none;
-  margin-left: 20px;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #d9b27d;
-}
-
-.hero {
-  min-height: 470px;
-  padding: 80px 8%;
-  display: flex;
-  align-items: center;
-  background:
-    linear-gradient(90deg, rgba(48,31,21,.88), rgba(48,31,21,.25)),
-    url("https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1600")
-    center/cover;
-  color: white;
-}
-
-.hero-content {
-  max-width: 550px;
-}
-
-.hero small {
-  color: #e5c69a;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-}
-
-.hero h1 {
-  font-size: clamp(40px, 7vw, 68px);
-  margin: 20px 0;
-  line-height: 1.08;
-}
-
-.hero p {
-  font-size: 17px;
-  line-height: 1.7;
-  margin-bottom: 28px;
-}
-
-.btn {
-  display: inline-block;
-  background: #b47d4d;
-  color: white;
-  padding: 14px 27px;
-  border-radius: 3px;
-  text-decoration: none;
-  border: none;
-  cursor: pointer;
-  font-size: 15px;
-}
-
-.btn:hover {
-  background: #8b5935;
-}
-
-section {
-  padding: 65px 7%;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 35px;
-}
-
-.section-title small {
-  color: #a4774c;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-}
-
-.section-title h2 {
-  font-size: 34px;
-  margin-top: 12px;
-}
-
-.categories {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 20px;
-}
-
-.category {
-  background: #e8d9c3;
-  text-align: center;
-  padding: 35px 15px;
-  border-radius: 5px;
-  transition: .3s;
-}
-
-.category:hover {
-  transform: translateY(-5px);
-}
-
-.category .emoji {
-  font-size: 55px;
-}
-
-.category h3 {
-  margin: 15px 0 8px;
-  font-size: 22px;
-}
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-}
-
-.product {
-  background: white;
-  border-radius: 5px;
-  overflow: hidden;
-  box-shadow: 0 4px 16px #5c412015;
-  text-align: center;
-  padding-bottom: 22px;
-}
-
-.product-picture {
-  height: 190px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(140deg, #e7d5bc, #c4a17c);
-  font-size: 75px;
-}
-
-.product h3 {
-  margin: 20px 10px 8px;
-  font-size: 20px;
-}
-
-.product p {
-  color: #9a704b;
-  margin-bottom: 15px;
-}
-
-.product .btn {
-  padding: 10px 20px;
-}
-
-.label {
-  display: inline-block;
-  background: #493629;
-  color: white;
-  padding: 5px 12px;
-  font-size: 11px;
-  letter-spacing: 1px;
-  margin-top: 12px;
-}
-
-.banner {
-  background: #493629;
-  color: #fff4df;
-  text-align: center;
-  padding: 55px 20px;
-}
-
-.banner h2 {
-  font-size: 32px;
-  margin-bottom: 15px;
-}
-
-.banner p {
-  line-height: 1.7;
-  margin-bottom: 22px;
-}
-
-footer {
-  background: #30241d;
-  color: #e8d9c3;
-  text-align: center;
-  padding: 28px 15px;
-  line-height: 1.8;
-  font-size: 13px;
-}
-
-@media(max-width: 600px) {
-  header {
-    justify-content: center;
-    text-align: center;
-  }
-
-  nav a {
-    margin: 0 7px;
-    font-size: 12px;
-  }
-
-  .hero {
-    min-height: 400px;
-    padding: 55px 7%;
-  }
-
-  section {
-    padding: 45px 6%;
-  }
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#f8f3e9;color:#493629}
+header{background:#493629;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:26px;letter-spacing:2px;font-weight:bold}
+.logo span{color:#d6ad78}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#fff1dd;text-decoration:none;font-size:14px}
+.hero{min-height:360px;padding:65px 8%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#332319e8,#33231935),url('https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1500') center/cover}
+.hero h1{font-size:clamp(38px,6vw,65px);max-width:600px}
+.hero p{margin:18px 0;line-height:1.7;max-width:500px}
+.btn{background:#a97448;color:white;border:0;padding:12px 20px;text-decoration:none;cursor:pointer;display:inline-block}
+.btn:hover{background:#754a2e}
+.intro{text-align:center;padding:38px 15px}
+.intro h2{font-size:32px;margin-bottom:10px}
+.intro p{color:#80664f}
+.controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:15px}
+input,select{padding:12px;border:1px solid #c6ae91;background:white;color:#493629;border-radius:3px}
+.catalog{padding:25px 6% 60px}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.card{background:white;border-radius:5px;overflow:hidden;box-shadow:0 3px 14px #49362918}
+.card img{width:100%;height:245px;object-fit:cover;background:#e9ddca}
+.info{padding:15px}
+.tag{font-size:10px;letter-spacing:2px;color:#a4774c}
+.info h3{font-size:17px;margin:8px 0}
+.info p{font-size:13px;color:#816b56;margin-bottom:12px}
+.price{font-weight:bold;font-size:17px;margin-bottom:12px}
+.pagination{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:30px;flex-wrap:wrap}
+.pagination button{border:1px solid #a9825b;padding:10px 14px;background:#fff;color:#493629;cursor:pointer}
+.pagination button.active,.pagination button:hover{background:#493629;color:white}
+#pageInfo{text-align:center;margin-top:15px;color:#765a41}
+.banner{background:#493629;color:#fff1dd;text-align:center;padding:48px 15px}
+footer{text-align:center;background:#30231b;color:#e9d8bf;padding:28px;line-height:1.8;font-size:13px}
+@media(max-width:950px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.card img{height:190px}header{justify-content:center}nav{justify-content:center}}
+@media(max-width:380px){.products{grid-template-columns:1fr}}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">MUNDO <span>WESTERN</span> 🤠</div>
-  <nav>
-    <a href="#inicio">Início</a>
-    <a href="#categorias">Categorias</a>
-    <a href="#produtos">Produtos</a>
-    <a href="#sobre">Sobre</a>
-  </nav>
+ <div class="logo">MUNDO <span>WESTERN</span> 🤠</div>
+ <nav>
+  <a href="#inicio">Início</a>
+  <a href="#catalogo" onclick="setCategory('botas')">Botas</a>
+  <a href="#catalogo" onclick="setCategory('calcas')">Calças</a>
+  <a href="#sobre">Sobre</a>
+ </nav>
 </header>
 
-<div class="hero" id="inicio">
-  <div class="hero-content">
-    <small>Moda country • Estilo western</small>
-    <h1>Seu estilo tem alma country.</h1>
-    <p>
-      Descubra o universo western com botas marcantes,
-      calças incríveis e looks cheios de personalidade.
-      Vista sua essência!
-    </p>
-    <a class="btn" href="#produtos">Explorar coleção</a>
-  </div>
-</div>
-
-<section id="categorias">
-  <div class="section-title">
-    <small>Encontre seu estilo</small>
-    <h2>Nosso universo country</h2>
-  </div>
-
-  <div class="categories">
-    <div class="category">
-      <div class="emoji">👢</div>
-      <h3>Botas Country</h3>
-      <p>Tradição e personalidade em cada passo.</p>
-    </div>
-
-    <div class="category">
-      <div class="emoji">👖</div>
-      <h3>Calças Zens</h3>
-      <p>Jeans e modelagens para arrasar no western.</p>
-    </div>
-
-    <div class="category">
-      <div class="emoji">🤠</div>
-      <h3>Looks Cowgirl</h3>
-      <p>Inspirações para montar seu visual.</p>
-    </div>
-  </div>
+<section class="hero" id="inicio">
+ <div>
+  <div style="letter-spacing:4px;color:#e6c49a">MODA COUNTRY • WESTERN</div>
+  <h1>Seu estilo tem alma country.</h1>
+  <p>Botas marcantes, jeans incríveis e a essência cowgirl em cada detalhe. Descubra seu próximo look!</p>
+  <a class="btn" href="#catalogo">EXPLORAR COLEÇÃO</a>
+ </div>
 </section>
 
-<section id="produtos">
-  <div class="section-title">
-    <small>Escolhas especiais</small>
-    <h2>Destaques da coleção</h2>
-  </div>
-
-  <div class="products">
-
-    <div class="product">
-      <div class="product-picture">👢</div>
-      <span class="label">WESTERN</span>
-      <h3>Bota Country Caramelo</h3>
-      <p>R$ 389,90</p>
-      <button class="btn" onclick="adicionar('Bota Country Caramelo')">Conhecer produto</button>
-    </div>
-
-    <div class="product">
-      <div class="product-picture">👖</div>
-      <span class="label">DESTAQUE</span>
-      <h3>Calça Jeans Flare</h3>
-      <p>R$ 249,90</p>
-      <button class="btn" onclick="adicionar('Calça Jeans Flare')">Conhecer produto</button>
-    </div>
-
-    <div class="product">
-      <div class="product-picture">👢</div>
-      <span class="label">COWGIRL</span>
-      <h3>Bota Western Bordada</h3>
-      <p>R$ 459,90</p>
-      <button class="btn" onclick="adicionar('Bota Western Bordada')">Conhecer produto</button>
-    </div>
-
-    <div class="product">
-      <div class="product-picture">👖</div>
-      <span class="label">ZENZ STYLE</span>
-      <h3>Calça Jeans Country</h3>
-      <p>R$ 279,90</p>
-      <button class="btn" onclick="adicionar('Calça Jeans Country')">Conhecer produto</button>
-    </div>
-
-  </div>
-</section>
-
-<div class="banner" id="sobre">
-  <h2>Mais que moda, um estilo de vida! 🤎</h2>
-  <p>
-    O Mundo Western celebra a liberdade, a autenticidade
-    e a beleza da moda country.
-  </p>
-  <a href="#inicio" class="btn">Voltar ao início</a>
+<div class="intro" id="catalogo">
+ <div style="letter-spacing:3px;color:#a4774c">NOSSA VITRINE</div>
+ <h2>Encontre seu estilo 🤎</h2>
+ <p>Escolha sua categoria e descubra nossa seleção western.</p>
 </div>
+
+<div class="controls">
+ <select id="category" onchange="changeCategory()">
+  <option value="botas">15 Botas Country</option>
+  <option value="calcas">20 Calças Jeans</option>
+ </select>
+ <input id="search" type="search" placeholder="Pesquisar produto..." oninput="render()">
+</div>
+
+<main class="catalog">
+ <div class="products" id="products"></div>
+ <div class="pagination" id="pagination"></div>
+ <div id="pageInfo"></div>
+</main>
+
+<section class="banner" id="sobre">
+ <h2>Mais que moda, um estilo de vida!</h2>
+ <p style="margin:15px">Autenticidade, liberdade e paixão pelo universo country.</p>
+ <a href="#inicio" class="btn">VOLTAR AO INÍCIO</a>
+</section>
 
 <footer>
-  <div class="logo">MUNDO <span>WESTERN</span></div>
-  <p>Onde a paixão pelo country encontra seu estilo.</p>
-  <p>Loja virtual demonstrativa • 2026</p>
-  <p>Preços ilustrativos. Não realizamos vendas reais.</p>
+ <div class="logo">MUNDO <span>WESTERN</span></div>
+ <p>Onde a paixão pelo country encontra seu estilo.</p>
+ <p>Loja demonstrativa • 2026</p>
+ <p>Preços ilustrativos. Não realizamos vendas reais.</p>
+ <p>Imagens de referência de produtos. Consulte os links das lojas para conhecer os originais.</p>
 </footer>
 
 <script>
-function adicionar(produto) {
-  alert("Você escolheu: " + produto +
-  "\nEsta é uma loja demonstrativa. 🤎");
-}
-</script>
+const boots = [
+ ["Bota Country Caramelo","https://stetson.com/cdn/shop/files/12-020-8621-4075-BR_Brown_1.jpg?v=1693507680","R$ 389,90"],
+ ["Bota Western Bordada","https://rodeobiker.com/cdn/shop/files/6286_e7acf039-991d-4c27-ad38-0310267a64c5.png?v=1762199900","R$ 459,90"],
+ ["Bota Texana Clássica","https://www.krsaddleshop.com/cdn/shop/files/EncinoLifestyle_800x.jpg?v=1755569887","R$ 429,90"],
+ ["Bota Country Chocolate","https://stetson.com/cdn/shop/files/12-020-8621-4075-BR_Brown_1.jpg?v=1693507680","R$ 399,90"],
+ ["Bota Western Feminina","https://rodeobiker.com/cdn/shop/files/6286_e7acf039-991d-4c27-ad38-0310267a64c5.png?v=1762199900","R$ 479,90"],
+ ["Bota Texana Caramelo","https://www.krsaddleshop.com/cdn/shop/files/EncinoLifestyle_800x.jpg?v=1755569887","R$ 419,90"],
+ ["Bota Country Café","https://stetson.com/cdn/shop/files/12-020-8621-4075-BR_Brown_1.jpg?v=1693507680","R$ 389,90"],
+ ["Bota Bordada Western","https://rodeobiker.com/cdn/shop/files/6286_e7acf039-991d-4c27-ad38-0310267a64c5.png?v=1762199900","R$ 499,90"],
+ ["Bota Cano Alto","https://www.krsaddleshop.com/cdn/shop/files/EncinoLifestyle_800x.jpg?v=1755569887","R$ 449,90"],
+ ["Bota Country Clássica","https://stetson.com/cdn/shop/files/12-020-8621-4075-BR_Brown_1.jpg?v=1693507680","R$ 419,90"],
+ ["Bota Western Rodeio","https://rodeobiker.com/cdn/shop/files/6286_e7acf039-991d-4c27-ad38-0310267a64c5.png?v=1762199900","R$ 459,90"],
+ ["Bota Couro Marrom","https://www.krsaddleshop.com/cdn/shop/files/EncinoLifestyle_800x.jpg?v=1755569887","R$ 439,90"],
+ ["Bota Texana Elegance","https://stetson.com/cdn/shop/files/12-020-8621-4075-BR_Brown_1.jpg?v=1693507680","R$ 489,90"],
+ ["Bota Country Premium","https://rodeobiker.com/cdn/shop/files/6286_e7acf039-991d-4c27-ad38-0310267a64c5.png?v=1762199900","R$ 519,90"],
+ ["Bota Western Ranch","https://www.krsaddleshop.com/cdn/shop/files/EncinoLifestyle_800x.jpg?v=1755569887","R$ 469,90"]
+];
 
+const jeans = [
+ ["Calça Jeans Flare","https://laherradurawwnc.com/cdn/shop/files/IMG-2746_1f77285c-adef-4ebb-9613-4bfae8525bb7.jpg?v=1779522142&width=800","R$ 249,90"],
+ ["Calça Jeans Zenz Style","https://www.wildwestbootstore.com/cdn/shop/files/1280_c51zutfkJW11ICe7_1445x.jpg?v=1759497700","R$ 279,90"],
+ ["Calça Boot Cut","https://thestabledoor.com.au/cdn/shop/files/ringers-western-womens-bowie-flare-jean-vintage-blue-wash-811.jpg?v=1777589025&width=1500","R$ 269,90"],
+ ["Calça Flare Escura","https://stetson.com/cdn/shop/files/11-054-0921-2422-BU_Blue_1.jpg?v=1741147999&width=1445","R$ 289,90"],
+ ["Jeans Cowgirl","https://starrwesternwear.com/cdn/shop/files/Wrangler-Womens-Bespoke-Trouser-Jeans-Alexandria-112367600__S_1.jpg?v=1782141578","R$ 299,90"],
+ ["Calça Jeans Western","https://laherradurawwnc.com/cdn/shop/files/IMG-2746_1f77285c-adef-4ebb-9613-4bfae8525bb7.jpg?v=1779522142&width=800","R$ 259,90"],
+ ["Jeans Bootcut Azul","https://www.wildwestbootstore.com/cdn/shop/files/1280_c51zutfkJW11ICe7_1445x.jpg?v=1759497700","R$ 279,90"],
+ ["Calça Flare Premium","https://thestabledoor.com.au/cdn/shop/files/ringers-western-womens-bowie-flare-jean-vintage-blue-wash-811.jpg?v=1777589025&width=1500","R$ 319,90"],
+ ["Jeans Zenz Inspired","https://stetson.com/cdn/shop/files/11-054-0921-2422-BU_Blue_1.jpg?v=1741147999&width=1445","R$ 289,90"],
+ ["Calça Country Clara","https://starrwesternwear.com/cdn/shop/files/Wrangler-Womens-Bespoke-Trouser-Jeans-Alexandria-112367600__S_1.jpg?v=1782141578","R$ 269,90"],
+ ["Jeans Flare Vintage","https://laherradurawwnc.com/cdn/shop/files/IMG-2746_1f77285c-adef-4ebb-9613-4bfae8525bb7.jpg?v=1779522142&width=800","R$ 299,90"],
+ ["Calça Jeans Bootcut","https://www.wildwestbootstore.com/cdn/shop/files/1280_c51zutfkJW11ICe7_1445x.jpg?v=1759497700","R$ 279,90"],
+ ["Jeans Western Azul","https://thestabledoor.com.au/cdn/shop/files/ringers-western-womens-bowie-flare-jean-vintage-blue-wash-811.jpg?v=1777589025&width=1500","R$ 289,90"],
+ ["Calça Cowgirl Flare","https://stetson.com/cdn/shop/files/11-054-0921-2422-BU_Blue_1.jpg?v=1741147999&width=1445","R$ 319,90"],
+ ["Jeans Zenz Look","https://starrwesternwear.com/cdn/shop/files/Wrangler-Womens-Bespoke-Trouser-Jeans-Alexandria-112367600__S_1.jpg?v=1782141578","R$ 299,90"],
+ ["Calça Jeans Tradicional","https://laherradurawwnc.com/cdn/shop/files/IMG-2746_1f77285c-adef-4ebb-9613-4bfae8525bb7.jpg?v=1779522142&width=800","R$ 239,90"],
+ ["Jeans Flare Moderna","https://www.wildwestbootstore.com/cdn/shop/files/1280_c51zutfkJW11ICe7_1445x.jpg?v=1759497700","R$ 309,90"],
+ ["Calça Country Elegance","https://thestabledoor.com.au/cdn/shop/files/ringers-western-womens-bowie-flare-jean-vintage-blue-wash-811.jpg?v=1777589025&width=1500","R$ 289,90"],
+ ["Jeans Bootcut Escura","https://stetson.com/cdn/shop/files/11-054-0921-2422-BU_Blue_1.jpg?v=1741147999&width=1445","R$ 279,90"],
+ ["Calça Western Premium","https://starrwesternwear.com/cdn/shop/files/Wrangler-Womens-Bespoke-Trouser-Jeans-Alexandria-112367600__S_1.jpg?v=1782141578","R$ 329,90"]
+];
+
+let page=1;
+const perPage=8;
+
+function setCategory(value){
+ document.getElementById("category").value=value;
+ page=1;
+ render();
+}
+
+function changeCategory(){
+ page=1;
+ render();
+}
+
+function render(){
+ const category=document.getElementById("category").value;
+ const query=document.getElementById("search").value.toLowerCase();
+ const list=category==="botas"?boots:jeans;
+ const filtered=list.filter(item=>item[0].toLowerCase().includes(query));
+ const pages=Math.max(1,Math.ceil(filtered.length/perPage));
+ if(page>pages)page=pages;
+ const start=(page-1)*perPage;
+ const shown=filtered.slice(start,start+perPage);
+
+ document.getElementById("products").innerHTML=shown.map(item=>`
+  <article class="card">
+   <img src="${item[1]}" alt="${item[0]}" loading="lazy">
+   <div class="info">
+    <div class="tag">${category==="botas"?"BOTAS COUNTRY":"JEANS • WESTERN"}</div>
+    <h3>${item[0]}</h3>
+    <p>Referência de estilo country</p>
+    <div class="price">${item[2]}</div>
+    <a class="btn" href="${category==="botas"?"https://stetson.com/collections/boots":"https://www.zenzwestern.com.br/"}" target="_blank" rel="noopener">Ver referências</a>
+   </div>
+  </article>
+ `).join("");
+
+ document.getElementById("pagination").innerHTML=
+  Array.from({length:pages},(_,i)=>`<button class="${page===i+1?"active":""}" onclick="goPage(${i+1})">${i+1}</button>`).join("");
+
+ document.getElementById("pageInfo").textContent=
+  filtered.length?`Página ${page} de ${pages} • ${filtered.length} produtos`:"Nenhum produto encontrado.";
+}
+
+function goPage(number){
+ page=number;
+ render();
+ document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
+}
+
+render();
+</script>
 </body>
 </html>
